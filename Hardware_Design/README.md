@@ -1,8 +1,8 @@
-# TECHNICAL PROJECT DOCUMENTATION
+ TECHNICAL PROJECT DOCUMENTATION
 
-# THREE-PHASE MOTOR MONITORING AND PROTECTION SYSTEM USING ESP32
+THREE-PHASE MOTOR MONITORING AND PROTECTION SYSTEM USING ESP32
 
-## 1. INTRODUCTION
+ 1. INTRODUCTION
 
 Three-phase induction motors are widely used in industrial applications because of their reliability, efficiency and ability to operate under different loading conditions. However, their operation can be affected by electrical and thermal abnormalities, which may result in reduced performance, insulation deterioration and motor failure.
 
